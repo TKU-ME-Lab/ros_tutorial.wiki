@@ -1,4 +1,4 @@
-### Chapter 0 安裝ubuntu和ROS
+### Chapter 0 安裝ubuntu和ROS環境建置
 
 * 0   [環境建置](https://github.com/martian491/ros_tutorial/wiki/0-%E7%92%B0%E5%A2%83%E5%BB%BA%E7%BD%AE)
 
