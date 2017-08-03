@@ -1,6 +1,6 @@
 ### Chapter 0 安裝ubuntu和ROS環境建置
 
-* 0.1   [Ubuntu環境建置](https://github.com/martian491/ros_tutorial/wiki/0-%E7%92%B0%E5%A2%83%E5%BB%BA%E7%BD%AE)
+* 0.1   [Ubuntu環境建置](https://github.com/martian491/ros_tutorial/wiki/0.1-Ubuntu%E7%92%B0%E5%A2%83%E5%BB%BA%E7%BD%AE)
 * 0.2   [ROS環境建置](https://github.com/martian491/ros_tutorial/wiki/0.2-ROS%E7%92%B0%E5%A2%83%E5%BB%BA%E7%BD%AE)
 ### Chapter 1 ROS架構介紹及範例
 
