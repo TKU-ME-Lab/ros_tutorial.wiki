@@ -12,6 +12,6 @@
 * 1.5 [Service範例](https://github.com/martian491/ros_tutorial/wiki/1.5-Service%E7%AF%84%E4%BE%8B)
 * 1.6 [Action範例](https://github.com/martian491/ros_tutorial/wiki/1.6-Action%E7%AF%84%E4%BE%8B)
 
-### Chapter 2 在ROS中作機器人建模
+### Chapter 2 在ROS中作機器人3D建模
 
 * 
