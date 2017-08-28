@@ -20,3 +20,11 @@
 * 2.4 [差速車機構](https://github.com/E809Lab/ros_tutorial/wiki/2.4-%E5%B7%AE%E9%80%9F%E8%BB%8A%E6%A9%9F%E6%A7%8B)
 
 ### Chapter 3 用Ros和Gazebo模擬機器人
+
+* 3.1 [Gazebo安裝和介紹](https://github.com/E809Lab/ros_tutorial/wiki/3.1-Gazebo%E5%AE%89%E8%A3%9D%E5%92%8C%E4%BB%8B%E7%B4%B9)
+* 3.2 在Gazebo模擬七軸手臂
+  * 3.2.1 在Gazebo建立七軸手臂模型
+  * 3.2.2 
+
+
+
