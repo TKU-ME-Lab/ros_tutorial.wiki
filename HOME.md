@@ -21,7 +21,7 @@
 
 ### Chapter 3 用Ros和Gazebo模擬機器人
 
-* 3.1 [Gazebo安裝和介紹](https://github.com/E809Lab/ros_tutorial/wiki/3.1-Gazebo%E4%BB%8B%E7%B4%B9%E5%8F%8A%E5%AE%89%E8%A3%9D)
+* 3.1 [Gazebo介紹及安裝](https://github.com/E809Lab/ros_tutorial/wiki/3.1-Gazebo%E4%BB%8B%E7%B4%B9%E5%8F%8A%E5%AE%89%E8%A3%9D)
 * 3.2 在Gazebo模擬七軸手臂
   * 3.2.1 在Gazebo建立七軸手臂模型
   * 3.2.2 
