@@ -25,7 +25,7 @@
 * 3.2 [在Gazebo模擬七軸手臂](https://github.com/E809Lab/ros_tutorial/wiki/3.2-%E5%9C%A8Gazebo%E6%A8%A1%E6%93%AC%E4%B8%83%E8%BB%B8%E6%89%8B%E8%87%82)
   * 3.2.1 [在Gazebo建立七軸手臂模型](https://github.com/E809Lab/ros_tutorial/wiki/3.2.1-%E5%9C%A8Gazebo%E5%BB%BA%E7%AB%8B%E4%B8%83%E8%BB%B8%E6%89%8B%E8%87%82%E6%A8%A1%E5%9E%8B)
   * 3.2.2 [Transmission及Gazebo Plugin](https://github.com/E809Lab/ros_tutorial/wiki/3.2.2-Transmission%E5%8F%8AGazebo-Plugin)
-  * 3.2.3 
+  * 3.2.3 [在Gazebo加入視覺感測器](https://github.com/E809Lab/ros_tutorial/wiki/3.2.3-%E5%9C%A8Gazebo%E5%8A%A0%E5%85%A5%E8%A6%96%E8%A6%BA%E6%84%9F%E6%B8%AC%E5%99%A8)
 
 
 
